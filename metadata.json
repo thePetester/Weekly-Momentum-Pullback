@@ -1,0 +1,6 @@
+{
+  "name": "Weekly Momentum Pullback Dashboard",
+  "description": "Interactive dashboard for weekly momentum pullbacks, volume expansion signals, and dynamic ADR risk management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
